@@ -26,6 +26,3 @@
 
 
 
-### 📫 Connect with Me
-- LinkedIn: [Your LinkedIn URL here]
-- Email: [Your email here]
